@@ -119,6 +119,13 @@ against code before depending on one.
 - Keep code and its relevant documentation aligned: add a docs task or include
   the doc file in `owned_files` when observable behavior, structure or contracts
   change.
+- If the plan adds a dependency or changes the approach to state, data flow,
+  caching or persistence, add a `doc-writer` task for an ADR
+  (`docs/architecture/adr/NNNN-<slug>.md`, fields and status per
+  `docs/README.md`), ordered before the tasks that implement the decision. The
+  ADR stays `Proposed` until the user accepts it. If an accepted ADR already
+  covers the decision, cite it instead; if the change supersedes one, say so in
+  the task.
 - Acceptance criteria must be observable and testable. Name the tests that
   should exist or change.
 

@@ -66,6 +66,7 @@ fails; agents without it return that section directly.
 - Plans are not stored in the repository by default.
 - Preloads the skills that implementers will follow, so the plan complies with them: `ddd-conventions`, `frontend-architecture`, `nestjs-backend-architecture`, `angular-developer`.
 - Follows the repo's own routing from `AGENTS.md`; loads only the docs the task needs.
+- Adds a `doc-writer` ADR task when the plan adds a dependency or changes the state, data-flow, caching or persistence approach; the ADR stays `Proposed` until the user accepts it.
 - Selects engineering insights per touched module with targeted grep, never by reading every `INSIGHTS.md`.
 - Self-contained tasks: exclusive `owned_files`, out-of-scope, exact checks, testable acceptance criteria.
 - Parallel tasks only with disjoint write sets and no shared contract.
