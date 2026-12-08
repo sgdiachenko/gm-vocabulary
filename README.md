@@ -56,6 +56,18 @@ Sign-up and login with bcrypt password hashing and a time-limited JWT. Pages are
 
 <img src="https://github.com/user-attachments/assets/d6dd3f6c-f87e-43bb-9ae3-c10d68b09170" alt="Login form with email and password" width="360">
 
+## Next
+
+Neither feature is built yet.
+
+### AI suggestions for a word
+
+For a word or phrase, the app will suggest a transcription, a translation, a short explanation and a few example sentences. The suggestion is a draft: the user edits or rejects it, and nothing is saved without confirmation. The model will be called from the API, so no provider key reaches the browser.
+
+### MCP server for words still to learn
+
+Users will be able to mark a word as learned. An MCP server will then let an AI assistant ask which words are not learned yet, for example to build a practice dialogue from them. It will be read-only and limited to the signed-in user's own words.
+
 ## Checks
 
 | Command | Purpose |
