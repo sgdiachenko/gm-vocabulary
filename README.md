@@ -4,32 +4,6 @@
 
 Built with Angular 22, NestJS 12 and MongoDB in an Nx 23 monorepo.
 
-## Implemented
-
-### Collections
-
-A collection lists its words with translations and descriptions. Words can be added, edited, deleted in bulk and previewed. **My Words** shows all personal words and filters them by collection and text.
-
-<img src="https://github.com/user-attachments/assets/c95d7ec6-6efa-4325-b1eb-bcd460bfc106" alt="Travel collection: a table of words with Ukrainian translations and English descriptions" width="720">
-
-### Preview for self-check
-
-Select words and press **View** to go through them one by one. The checkboxes hide or reveal the word, translation and description, so you can recall the hidden part before showing it. The translation and description start hidden.
-
-<img src="https://github.com/user-attachments/assets/025c6459-ba58-45e9-a973-a814e8c381bf" alt="Preview dialog: the word and description are shown, the translation is covered" width="720">
-
-### Library
-
-**Library** holds your own collections and those shared by other users. Shared collections are visible to signed-in users only. Words copied from one become your own independent records.
-
-<img src="https://github.com/user-attachments/assets/d9893e87-486b-4640-865b-5876cd61ab8d" alt="Library: own collections, one marked as shared, and collections shared by other users" width="720">
-
-### Sign-in
-
-Sign-up and login with bcrypt password hashing and a time-limited JWT. Pages are guarded in the browser, and the API checks the token on its own.
-
-<img src="https://github.com/user-attachments/assets/d6dd3f6c-f87e-43bb-9ae3-c10d68b09170" alt="Login form with email and password" width="360">
-
 ## Run and stop
 
 With Docker Compose and npm:
@@ -55,6 +29,32 @@ npm run start:server
 ```sh
 npm start
 ```
+
+## Implemented
+
+### Collections
+
+A collection lists its words with translations and descriptions. Words can be added, edited, deleted in bulk and previewed. **My Words** shows all personal words and filters them by collection and text.
+
+<img src="https://github.com/user-attachments/assets/c95d7ec6-6efa-4325-b1eb-bcd460bfc106" alt="Travel collection: a table of words with Ukrainian translations and English descriptions" width="720">
+
+### Preview for self-check
+
+Select words and press **View** to go through them one by one. The checkboxes hide or reveal the word, translation and description, so you can recall the hidden part before showing it. The translation and description start hidden.
+
+<img src="https://github.com/user-attachments/assets/025c6459-ba58-45e9-a973-a814e8c381bf" alt="Preview dialog: the word and description are shown, the translation is covered" width="720">
+
+### Library
+
+**Library** holds your own collections and those shared by other users. Shared collections are visible to signed-in users only. Words copied from one become your own independent records.
+
+<img src="https://github.com/user-attachments/assets/d9893e87-486b-4640-865b-5876cd61ab8d" alt="Library: own collections, one marked as shared, and collections shared by other users" width="720">
+
+### Sign-in
+
+Sign-up and login with bcrypt password hashing and a time-limited JWT. Pages are guarded in the browser, and the API checks the token on its own.
+
+<img src="https://github.com/user-attachments/assets/d6dd3f6c-f87e-43bb-9ae3-c10d68b09170" alt="Login form with email and password" width="360">
 
 ## Checks
 
