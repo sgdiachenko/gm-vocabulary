@@ -1,6 +1,6 @@
 # GM Vocabulary
 
-**GM Vocabulary is a personal vocabulary app: keep words with translations and descriptions, group them into collections and reuse what other users share.** It is not a learning management or spaced-repetition system.
+**GM Vocabulary is a personal vocabulary app: keep words with translations and descriptions, group them into collections and reuse what other users share.** It is not a learning management system, and spaced repetition is [planned](#next), not built.
 
 Built with Angular 22, NestJS 12 and MongoDB in an Nx 23 monorepo.
 
@@ -58,15 +58,19 @@ Sign-up and login with bcrypt password hashing and a time-limited JWT. Pages are
 
 ## Next
 
-Neither feature is built yet.
+None of this is built yet.
 
-### AI suggestions for a word
+### Practice with spaced repetition
 
-For a word or phrase, the app will suggest a transcription, a translation, a short explanation and a few example sentences. The suggestion is a draft: the user edits or rejects it, and nothing is saved without confirmation. The model will be called from the API, so no provider key reaches the browser.
+The preview will become a practice session: the user answers "I know it" or "I don't", and the app decides when to show the word again.
 
-### MCP server for words still to learn
+### AI suggestions and pronunciation
 
-Users will be able to mark a word as learned. An MCP server will then let an AI assistant ask which words are not learned yet, for example to build a practice dialogue from them. It will be read-only and limited to the signed-in user's own words.
+For a word or phrase, the app will suggest a transcription, a translation, a short explanation and a few example sentences. The suggestion is a draft: the user edits or rejects it, and nothing is saved without confirmation. The model will be called from the API, so no provider key reaches the browser. A button will read the word aloud.
+
+### MCP server for words due for review
+
+An MCP server will let an AI assistant ask which words are due, for example to build a practice dialogue from them. It will be read-only and limited to the signed-in user's own words.
 
 ## Checks
 
